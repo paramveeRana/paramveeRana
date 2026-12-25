@@ -1,4 +1,4 @@
-# Paramveer Singh
+# Paramveer Sisodiya
 
 I build software end to end: native and cross-platform apps, backends, real-time systems and the pipelines between them.
 
